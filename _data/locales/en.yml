@@ -1,0 +1,3 @@
+# Overrides single texts of the theme, everything else stays as shipped.
+tabs:
+  about: About me
